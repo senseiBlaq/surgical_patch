@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+
+# Python & Mac Cache
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+
+# Secrets & Database
+*.csv
+db.sqlite3
+.env

@@ -1,1 +1,3 @@
-# from .account import BankAccount
+from .account import BankAccount
+
+__all__ =["BankAccount"]

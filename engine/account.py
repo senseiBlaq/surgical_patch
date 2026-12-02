@@ -10,7 +10,7 @@ class BankAccount ():
 
    # description for the class
     def __str__(self) -> str:
-        return f" Account Details \n {self.account_name} \n {self.account_num}"
+        return f" Account Details \n {self.account_name} \n {self.account_num} \n £{self.balance}"
 
 
     def withdraw (self, amount):

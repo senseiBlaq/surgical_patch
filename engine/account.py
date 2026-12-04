@@ -18,12 +18,14 @@ class BankAccount ():
             raise ValueError ("Insuffient funds to complete transaction")
         if amount <= 0:
             raise ValueError("invalid amount, Try again ")
+            self.balance = self.balance
         else:
             self.balance -= amount
 
     def deposit (self, amount):
         if amount <= 0:
             raise ValueError ("incorrect amount. Check and try again")
+            self.balance = self.balance
         else:
             self.balance += amount
 
